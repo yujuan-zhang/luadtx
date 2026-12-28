@@ -510,7 +510,7 @@ st.markdown(flow_html, unsafe_allow_html=True)
 with st.expander("ⓘ Filtering criteria"):
     st.markdown(
         "- **Expressed:** TPM ≥ 1\n"
-        "- **Variant-derived Peptides:** real UniProt sequence + missense substitution\n"
+        "- **Variants with Peptides:** variants that yield a real mutant peptide (real UniProt sequence + missense substitution); their epitope windows are counted in the next step\n"
         "- **Peptide-HLA Evaluations:** candidate 8-11mer windows × HLA alleles evaluated\n"
         "- **Presented Candidates:** IC50 ≤ 500nM"
     )
